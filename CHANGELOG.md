@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.0.8
+
+### Dec 27, 2026
+
+### ✨ Updated
+
+- Updated `exception_type` to `^0.1.1`.
+
 ## 0.0.7
 
 ### Dec 26, 2026
