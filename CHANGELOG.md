@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.0.7
+
+### Dec 26, 2026
+
+### ✨ Updated
+
+- Updated `app_toast` to `^0.0.8`.
+
 ## 0.0.6
 
 ### Dec 26, 2026
